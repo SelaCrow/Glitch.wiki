@@ -47,7 +47,7 @@
 
 
 **As a customer, I want to view the items currently in my shopping cart so that I can review my selections before proceeding to checkout.**
-- **When I navigate to the shopping cart page (`user/cart`), I expect to see a list of all the items in my cart.**
+- **When I navigate to the shopping cart page (`/user/cart`), I expect to see a list of all the items in my cart.**
 - **For each item, I want to see details such as the game title, price, quantity, and total cost.**
 - **I want to have the option to update the quantity of each item or remove items from my cart if needed.**
 - **If there are no items in my cart, I want to see a message indicating that my cart is empty.**
