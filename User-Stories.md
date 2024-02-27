@@ -35,6 +35,40 @@
 ### Browsing Reviews
 - **Details on browsing, searching, and filtering reviews can be listed similarly, focusing on the user's journey and the specific page routes they will interact with.**
 
+
+
+##Shopping Cart Management
+
+###Adding Games to Cart
+**As a customer, I want to be able to add games to my shopping cart so that I can easily purchase them later.**
+- **When I'm browsing the game detail page (`/games/:id`), I want to see an "Add to Cart" button prominently displayed.**
+- **Upon clicking the "Add to Cart" button, I expect the game to be added to my shopping cart.**
+- **I want to receive visual confirmation that the game has been successfully added to my cart.**
+
+
+**As a customer, I want to view the items currently in my shopping cart so that I can review my selections before proceeding to checkout.**
+- **When I navigate to the shopping cart page (`user/cart`), I expect to see a list of all the items in my cart.**
+- **For each item, I want to see details such as the game title, price, quantity, and total cost.**
+- **I want to have the option to update the quantity of each item or remove items from my cart if needed.**
+- **If there are no items in my cart, I want to see a message indicating that my cart is empty.**
+- **In case of any errors or issues loading my cart, I want to be notified so that I can try again later.**
+###Updating Cart Items
+**As a customer, I want to be able to update the quantity of items in my shopping cart to reflect any changes in my purchasing decisions.**
+- **When viewing my cart, I want to see controls (e.g., input fields or buttons) to adjust the quantity of each item.**
+- **Upon updating the quantity of an item, I expect the total cost to be recalculated and displayed accordingly.**
+- **I want to receive visual feedback confirming that my changes have been successfully applied to the cart.**
+
+###Deleting Cart Items
+
+**As a customer, I want to be able to remove items from my shopping cart that I no longer wish to purchase.**
+
+- **When viewing my cart, I want to see a "Remove" button or similar control next to each item.**
+- **Upon clicking the "Remove" button for an item, I expect the item to be promptly removed from my cart.**
+- **I want to receive visual confirmation that the item has been successfully removed from my cart.**
+Failure Path:
+- **In case I accidentally attempt to remove an item that is no longer available or already removed, I expect to see a message indicating the unavailability.**
+
+
 ## Wishlist Management
 ### Adding Games to Wishlist
 **As a gamer, I want to add games to my wishlist.**
@@ -46,6 +80,9 @@
 - **when I go to (`/user/wishlist`).**
   - I can view my wishlist
   - I can delete items off my wishlist
+
+
+
 
 
 ## Library Management
