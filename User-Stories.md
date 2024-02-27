@@ -43,18 +43,22 @@
   - **So that** I can keep track of games I am interested in purchasing in the future.
 
 ### Viewing Wishlist
-- **Similar details for viewing the wishlist, specifying the route and user actions.**
+- **when i go to (/user/wishlist).**
+  - I can view my wishlist
+  - I can delete items off my wishlist
+
 
 ## Library Management
 ### Adding Games to Library
-**As a gamer, I want to add new games to my library after purchase.**
+**As a gamer, When I go to (/user/library)**
+- I want to add new games to my library after purchase.**
 - **When I have completed a purchase:**
   - I would like the game(s) to be automatically added to my library.
   - **So that** I can easily access my purchased games without additional steps.
 
 ### Viewing and Organizing Library
 **As a player, I want to view and organize the games in my library.**
-- **When I'm on the library page (`/library`):**
+- **When I'm on the library page (`/user/library`):**
   - I would like to sort and filter my games based on criteria such as genre, playtime, or purchase date.
   - I would like to categorize games into custom collections for easier access.
   - **So that** I can personalize my gaming experience and navigate my collection efficiently.
