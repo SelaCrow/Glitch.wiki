@@ -40,13 +40,13 @@
 ## Shopping Cart Management
 
 ### Adding Games to Cart
-**As a customer, I want to be able to add games to my shopping cart so that I can easily purchase them later.
+**As a customer, I want to be able to add games to my shopping cart so that I can easily purchase them later.**
 - When I'm browsing the game detail page (`/games/:id`), I want to see an "Add to Cart" button prominently displayed.
 - Upon clicking the "Add to Cart" button, I expect the game to be added to my shopping cart.
 - I want to receive visual confirmation that the game has been successfully added to my cart.
 
 
-**As a customer, I want to view the items currently in my shopping cart so that I can review my selections before proceeding to checkout.
+**As a customer, I want to view the items currently in my shopping cart so that I can review my selections before proceeding to checkout.**
  - When I navigate to the shopping cart page (`/user/cart`), I expect to see a list of all the items in my cart.
  - For each item, I want to see details such as the game title, price, quantity, and total cost.
  - I want to have the option to update the quantity of each item or remove items from my cart if needed.
