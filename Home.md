@@ -1,6 +1,3 @@
-Welcome to the Glitch wiki!
- Steam Clone Platform Features
-
 ## Full CRUD Features
 
 ### Game Reviews Management
@@ -9,13 +6,18 @@ Welcome to the Glitch wiki!
 - **Update**: Users can edit review content or rating.
 - **Delete**: Users can remove reviews entirely.
 
-### Game Library Management
-- **Create**: Users can add games to their library after purchase.
-- **Read**: Users can view and sort the games in their library.
-- **Update**: Users can organize, categorize, or edit game details.
-- **Delete**: Users can remove games from their library or hide them.
+### Shopping Cart Management
+- **Create**: Users can add games to their shopping cart.
+- **Read**: Users can view the items in their shopping cart.
+- **Update**: Users can change the quantity of the items or update their selections in the shopping cart.
+- **Delete**: Users can remove items from their shopping cart.
 
-## Other Features with Specific CRUD Operations
+## Partial CRUD Features
+
+### Game Library Management
+- **Read**: Users can view and sort the games in their library after purchase.
+- **Update**: Users can organize, categorize, or edit game details in their library.
+- **Delete**: Users can remove games from their library or hide them.
 
 ### Friend System
 - **Create**: Users can send friend requests.
@@ -26,8 +28,6 @@ Welcome to the Glitch wiki!
 - **Create**: Users can send messages to other users.
 - **Read**: Users can read messages from other users.
 - **Delete**: Users can delete messages from their chat history.
-
-## Partial CRUD Features
 
 ### Game Wishlist
 - **Create**: Users can add games to their wishlist.
