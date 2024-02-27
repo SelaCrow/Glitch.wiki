@@ -37,9 +37,9 @@
 
 
 
-##Shopping Cart Management
+## Shopping Cart Management
 
-###Adding Games to Cart
+### Adding Games to Cart
 **As a customer, I want to be able to add games to my shopping cart so that I can easily purchase them later.**
 - **When I'm browsing the game detail page (`/games/:id`), I want to see an "Add to Cart" button prominently displayed.**
 - **Upon clicking the "Add to Cart" button, I expect the game to be added to my shopping cart.**
@@ -52,13 +52,14 @@
 - **I want to have the option to update the quantity of each item or remove items from my cart if needed.**
 - **If there are no items in my cart, I want to see a message indicating that my cart is empty.**
 - **In case of any errors or issues loading my cart, I want to be notified so that I can try again later.**
-###Updating Cart Items
+
+### Updating Cart Items
 **As a customer, I want to be able to update the quantity of items in my shopping cart to reflect any changes in my purchasing decisions.**
 - **When viewing my cart, I want to see controls (e.g., input fields or buttons) to adjust the quantity of each item.**
 - **Upon updating the quantity of an item, I expect the total cost to be recalculated and displayed accordingly.**
 - **I want to receive visual feedback confirming that my changes have been successfully applied to the cart.**
 
-###Deleting Cart Items
+### Deleting Cart Items
 
 **As a customer, I want to be able to remove items from my shopping cart that I no longer wish to purchase.**
 
