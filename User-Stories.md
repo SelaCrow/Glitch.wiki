@@ -67,7 +67,8 @@
  - Upon clicking the "Remove" button for an item, I expect the item to be promptly removed from my cart.
  - I want to receive visual confirmation that the item has been successfully removed from my cart.
 
-** Failure Path:**
+
+### Failure Path:
 
  - In case I accidentally attempt to remove an item that is no longer available or already removed, I expect to see a message indicating the unavailability.**
 
