@@ -43,14 +43,14 @@
   - **So that** I can keep track of games I am interested in purchasing in the future.
 
 ### Viewing Wishlist
-- **when i go to (/user/wishlist).**
+- **when I go to (`/user/wishlist`).**
   - I can view my wishlist
   - I can delete items off my wishlist
 
 
 ## Library Management
 ### Adding Games to Library
-**As a gamer, When I go to (/user/library)**
+**As a gamer, When I go to (`/user/library`)**
 - I want to add new games to my library after purchase.**
 - **When I have completed a purchase:**
   - I would like the game(s) to be automatically added to my library.
